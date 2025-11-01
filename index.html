@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <title>number guessing game ~ syakatech-x</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <div class="number-guessing-game">
+                <h1>Game Tebak Angka</h1>
+                <img src="img/search-darkblue.svg">
+                <h3>Tebak angka dari 1-100</h3>
+                <div class="column">
+                    <input type="number" id="input-number" /><button
+                        id="guess-btn"
+                    >
+                        Tebak
+                    </button>
+                </div>
+                <div class="column-2">
+                  <p id="score">Skor : 0</p>
+                  <p id="change">Kesempatan : 7</p>
+                </div>
+                <p id="result">Hasil :</p>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

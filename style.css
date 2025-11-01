@@ -1,0 +1,97 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Sans-Serif, Arial;
+}
+.container {
+    padding: 4px 0;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(60deg, #0a004f, #0e0071);
+}
+.number-guessing-game {
+    padding: 8px 12px;
+    margin: 150px auto;
+    width: 90%;
+    max-width: 450px;
+    background: #fff;
+    box-sizing: border-box;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px 1px rgba(0, 0, 0, 0.26);
+    text-align: center;
+}
+.number-guessing-game h1 {
+    margin: 8px 0;
+    font-size: 30px;
+    color: #060030;
+}
+.number-guessing-game img {
+    width: 50px;
+    margin: 25px auto;
+    display: block;
+}
+.number-guessing-game h3 {
+    margin: 16px;
+    color: #444;
+}
+.column {
+    margin: 24px 0;
+    width: 100%;
+    display: flex;
+    gap: 8px;
+}
+.column input {
+    padding: 8px 10px;
+    font-size: 14px;
+    border: 2px solid #ccc;
+    outline: 0;
+    border-radius: 20px;
+}
+.column input:focus {
+    outline: 2px solid #624aff;
+}
+#guess-btn {
+    flex: 1;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 800;
+    background: linear-gradient(45deg, #1500a2, #3719ff);
+    border: 0;
+    outline: 0;
+    border-radius: 20px;
+    transition: all 0.2s;
+}
+#guess-btn:hover:active {
+    background: linear-gradient(45deg, #3719ff, #5a41ff);
+    transform: scale(0.9);
+}
+.column-2 {
+  display: flex;
+  width: 100%;
+  color: #060030;
+  font-weight: 800;
+}
+.column-2 p {
+  flex: 1;
+}
+#score {
+  transition: transform .2s;
+}
+#score.bump {
+  transform: scale(1.2);
+}
+#result {
+    display: none;
+    font-size: 20px;
+    font-weight: 800;
+    color: #060030;
+}
+@media (min-width: 769px) {
+  .number-guessing-game {
+    margin-top: 280px;
+    padding-bottom: 10px;
+  }
+  .column input {
+    flex: 2;
+  }
+}
